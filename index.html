@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Tu Nombre</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Tu Nombre</div>
+  <div class="nav-links">
+    <a href="#skills">stack</a>
+    <a href="#projects">proyectos</a>
+    <a href="#contact">contacto</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-tag">Estudiante de desarrollo de software</div>
+  <h1>Construyo cosas<br>para <em>el futuro.</em></h1>
+  <p class="hero-desc">Apasionado por el backend y las bases de datos. Trabajo con Java, Python y Spring Boot para construir aplicaciones robustas. Actualmente en formación y buscando colaborar en proyectos reales.</p>
+  <div class="hero-actions">
+    <a href="#projects"><button class="btn-primary">Ver proyectos</button></a>
+    <a href="#contact"><button class="btn-secondary">Escribime</button></a>
+  </div>
+</div>
+
+<section id="skills">
+  <div class="section-label"><span></span> Tecnologías</div>
+  <div class="tech-grid">
+    <div class="tech-item">
+      <div class="tech-name">Java</div>
+      <div class="tech-level">Lenguaje principal</div>
+      <div class="tech-bar"><div class="tech-bar-fill" style="width:82%"></div></div>
+    </div>
+    <div class="tech-item">
+      <div class="tech-name">Spring Boot</div>
+      <div class="tech-level">Framework backend</div>
+      <div class="tech-bar"><div class="tech-bar-fill" style="width:72%"></div></div>
+    </div>
+    <div class="tech-item">
+      <div class="tech-name">Python</div>
+      <div class="tech-level">Scripts / análisis</div>
+      <div class="tech-bar"><div class="tech-bar-fill" style="width:75%"></div></div>
+    </div>
+    <div class="tech-item">
+      <div class="tech-name">SQL</div>
+      <div class="tech-level">Bases de datos</div>
+      <div class="tech-bar"><div class="tech-bar-fill" style="width:70%"></div></div>
+    </div>
+    <div class="tech-item">
+      <div class="tech-name">Git / GitHub</div>
+      <div class="tech-level">Control de versiones</div>
+      <div class="tech-bar"><div class="tech-bar-fill" style="width:78%"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-label"><span></span> Proyectos</div>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-num">01 —</div>
+      <div class="project-title">Nombre del proyecto</div>
+      <div class="project-desc">Descripción breve: qué hace, qué problema resuelve y qué aprendiste desarrollándolo.</div>
+      <div class="project-tags">
+        <span class="tag">Java</span>
+        <span class="tag">Spring Boot</span>
+        <span class="tag">SQL</span>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-num">02 —</div>
+      <div class="project-title">Otro proyecto</div>
+      <div class="project-desc">Podés agregar un proyecto académico, un ejercicio personal o algo que hayas construido para aprender.</div>
+      <div class="project-tags">
+        <span class="tag">Python</span>
+        <span class="tag">Git</span>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-num">03 —</div>
+      <div class="project-title">API REST</div>
+      <div class="project-desc">Ejemplo: una API con autenticación, endpoints y base de datos relacional. Mostrá lo que sabés hacer.</div>
+      <div class="project-tags">
+        <span class="tag">Spring Boot</span>
+        <span class="tag">Java</span>
+        <span class="tag">SQL</span>
+        <span class="tag">GitHub</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-label"><span></span> Contacto</div>
+  <div class="contact-block">
+    <div>
+      <div class="contact-heading">Hablemos.</div>
+      <p class="contact-sub">¿Tenés una idea, una propuesta o querés conectar? No dudes en escribirme.</p>
+      <div class="contact-links">
+        <a class="contact-link" href="https://github.com/tunombredeusuario" target="_blank">
+          <div class="contact-link-icon">gh</div>
+          github.com/tunombredeusuario
+        </a>
+        <a class="contact-link" href="https://linkedin.com/in/tu-nombre" target="_blank">
+          <div class="contact-link-icon">li</div>
+          linkedin.com/in/tu-nombre
+        </a>
+        <a class="contact-link" href="mailto:tuemail@email.com">
+          <div class="contact-link-icon">@</div>
+          tuemail@email.com
+        </a>
+      </div>
+    </div>
+    <div class="contact-form">
+      <input type="text" placeholder="Tu nombre"/>
+      <input type="email" placeholder="tu@email.com"/>
+      <textarea placeholder="Tu mensaje..."></textarea>
+      <button class="btn-primary" style="align-self:flex-start">Enviar mensaje</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-text">Tu Nombre — Portfolio 2025</div>
+  <div class="footer-text">Java · Spring Boot · Python · SQL</div>
+</footer>
+
+</body>
+</html>
